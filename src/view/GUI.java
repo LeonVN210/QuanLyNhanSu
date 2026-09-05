@@ -1001,7 +1001,7 @@ public class GUI extends JFrame {
 	}
 
 	// TÍNH NĂNG 8: CHỈNH SỬA NHANH VỊ TRÍ (Shortcut nhảy Tab)
-	// Cho phép click đúp vào cột Vị trí để mở thẳng sang Tab Lịch sử chức vụ của Hồ sơ
+	// Cho phép click chuột phải vào cột Vị trí rồi chọn ô "Chỉnh sửa nhanh ô này" để mở thẳng sang Tab Lịch sử chức vụ của Hồ sơ
 	private void quickEditCell(int viewRow, int viewCol) {
 		if (viewRow < 0 || viewCol < 0) return;
 		int modelRow = nhanVienTable.convertRowIndexToModel(viewRow);
